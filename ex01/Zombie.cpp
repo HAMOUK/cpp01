@@ -1,8 +1,6 @@
 #include "Zombie.hpp"
 
-Zombie::Zombie(){
-	
-}
+Zombie::Zombie(){}
 
 Zombie::Zombie(std::string str){
 	_name = str;
