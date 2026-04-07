@@ -1,0 +1,11 @@
+.DS_Store
+*.o
+*.txt
+*.md
+ex00/zombie
+ex01/zombiehorde
+ex02/brain
+ex03/unnecessaryViolence
+ex04/sedIsForLosers
+ex05/harl_2.0
+ex06/harlFilter

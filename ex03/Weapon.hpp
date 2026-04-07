@@ -12,8 +12,9 @@ class Weapon {
 	Weapon();
 	Weapon(std::string weapon);
 	~Weapon();
-	Weapon getType();
+	const std::string& getType() const; // pourquoi const ?
 	void setType(std::string type);
 };
 
 #endif
+

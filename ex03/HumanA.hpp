@@ -8,8 +8,7 @@ class HumanA {
 	std::string _name;
 	Weapon& _weapon;
 	public:
-	HumanA();
-	HumanA(std::string name, Weapon);
+	HumanA(std::string name, Weapon& Weapon);
 	~HumanA();
 	void attack();
 };

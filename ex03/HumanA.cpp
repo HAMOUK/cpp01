@@ -1,10 +1,8 @@
 #include "HumanA.hpp"
 
-HumanA::HumanA(){}
 
-HumanA::HumanA(std::string name, Weapon weapon){
+HumanA::HumanA(std::string name, Weapon& weapon) : _weapon(weapon){
 	_name = name;
-	_weapon = weapon;
 }
 
 HumanA::~HumanA(){

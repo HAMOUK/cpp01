@@ -10,7 +10,7 @@ Weapon::~Weapon(){
 	std::cout << _type << " destroyed" << std::endl;
 }
 
-Weapon Weapon::getType(){
+const std::string& Weapon::getType() const {
 	return _type;
 }
 

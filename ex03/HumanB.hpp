@@ -11,6 +11,7 @@ class HumanB {
 	HumanB();
 	HumanB(std::string name);
 	~HumanB();
+	void setWeapon(Weapon& weapon);
 	void attack();
 };
 
